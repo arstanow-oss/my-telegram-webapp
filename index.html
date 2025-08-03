@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telegram Web App Demo</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      text-align: center;
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin-top: 40px;
+      cursor: pointer;
+      background-color: #0088cc;
+      color: white;
+      border: none;
+      border-radius: 8px;
+    }
+    button:hover {
+      background-color: #006699;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to WayCash Airdrop</h1>
+  <p>Click the button below to claim your free tokens!</p>
+  <button id="claimBtn">Claim Tokens</button>
+
+  <script>
+    const tg = window.Telegram.WebApp;
+    tg.expand();
+
+    document.getElementById('claimBtn').addEventListener('click', () => {
+      tg.sendData("User clicked Claim Tokens");
+      alert("Thank you! Your claim is being processed.");
+    });
+  </script>
+</body>
+</html>
